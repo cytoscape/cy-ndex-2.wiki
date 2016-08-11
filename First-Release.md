@@ -23,5 +23,8 @@
   * Option 3: Silent download from Github release
     * When user install the app from the Store, it downloads platform dependent zip from Github release
 
+  * Dependencies:
+    * New version of cx-support
+    * AND cyREST supporting CX
 
 ## Testing
