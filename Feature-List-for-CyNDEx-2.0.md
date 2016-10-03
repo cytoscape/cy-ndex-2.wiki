@@ -1,20 +1,22 @@
 The following features describe the current behavior of CyNDEx v1.0 with one addition (see below) 
 
-### Configure an NDEx connection
+### Create an NDEx Connection Configuration
 * Defaults to www.ndexbio.org, anonymous user
 * User can optionally add account credentials
 * Stored NDEx connection configurations persist between sessions.
 * This is particularly helpful for cytoscape users switching between NDEx user accounts - i.e. switching to be the admin user for your lab's NDEx account and uploading under those credentials.
 
-### Select an NDEx connection to make "current"
+### Make an NDEx connection configuration the "current NDEx"
+* CyNDEx v1.0 checks the connection and authenticates the user when a new configuration becomes current.
 
 ### Search for Networks in the current NDEx
-* Includes option to restrict search to networks owned by the user
+* Includes option to restrict search to networks _owned_ by the user
 
 ### Retrieve a Network from the current NDEx as a Collection
 * The collection for a simple network from NDEx is a collection with only one view
 
 ### Save Collection to current NDEx as new Network
+* Not enabled for anonymous connections
 
 ### Save Collection to current NDEx as an update to the corresponding NDEx network. 
 * Update in CyNDEx v1.0 requires that the network was _loaded_ from the current NDEx
