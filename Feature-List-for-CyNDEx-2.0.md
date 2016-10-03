@@ -11,9 +11,14 @@ The following features describe the current behavior of CyNDEx v1.0 with one add
 
 ### Search for Networks in the current NDEx
 * Includes option to restrict search to networks _owned_ by the user
+* Search results in table view.  
+* Search results may be sorted by column. 
 
 ### Retrieve a Network from the current NDEx as a Collection
 * The collection for a simple network from NDEx is a collection with only one view
+
+### Retrieve a Neighborhood Query Result from a Network in the current NDEx as a Collection
+* Not clear if this is a critical feature. If this poses any problems, we should discuss.
 
 ### Save Collection to current NDEx as new Network
 * Not enabled for anonymous connections
