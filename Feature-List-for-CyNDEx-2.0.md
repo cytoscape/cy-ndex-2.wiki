@@ -16,7 +16,7 @@ The following features describe the current behavior of CyNDEx v1.0 with one add
 
 ### Save Collection to current NDEx as new Network
 
-### Save Collection to current NDEx as an update, changing the network at the UUID specified when the collection was retrieved
+### Save Collection to current NDEx as an update to the corresponding NDEx network. 
 * Update in CyNDEx v1.0 requires that the network was _loaded_ from the current NDEx
 * Possible improvement for CyNDEx 2.0: enable updating of a network immediately after saving as a new network. In v1.0, it is confusing that after saving a new network it cannot be updated without re-loading. CyNDEx v1.0 does not associate the returned UUID of the new network with the in-memory structure from which it was saved.
 
