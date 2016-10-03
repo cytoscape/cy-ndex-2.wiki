@@ -1,9 +1,9 @@
 The following features describe the current behavior of CyNDEx v1.0 with one addition (see below) 
 
 ### Configure an NDEx connection
-* defaults to www.ndexbio.org, anonymous user
-* user can optionally add account credentials
-* NDEx connections persist between sessions.
+* Defaults to www.ndexbio.org, anonymous user
+* User can optionally add account credentials
+* Stored NDEx connection configurations persist between sessions.
 * This is particularly helpful for cytoscape users switching between NDEx user accounts - i.e. switching to be the admin user for your lab's NDEx account and uploading under those credentials.
 
 ### Select an NDEx connection to make "current"
