@@ -21,7 +21,7 @@ The following features describe the current behavior of CyNDEx v1.0 with one add
 
 ### Retrieve a Neighborhood Query Result from a Network in the current NDEx as a Collection (Disabled)
 * Not clear if this is a critical feature. If this poses any problems, we should discuss.
-*Rudi- _I remember we disabled this feature because there was a security problem (maybe exposing private networks when run by an anonymous user?)_
+* Rudi- _I remember we disabled this feature because there was a security problem (maybe exposing private networks when run by an anonymous user?)_
 
 ## EXPORTING TO THE NDEx SERVER
 ### Save collection to current NDEx as New Network
@@ -33,4 +33,4 @@ The following features describe the current behavior of CyNDEx v1.0 with one add
 
 ### Save Network View within Collection to current NDEx as a New Network
 * Note that when the resulting network is loaded later, it will appear in Cytoscape as a collection with a single view.
-*Rudi- _Let's consider this use case: 1) I export a network with 1 view to NDEx **as New Network**. 2) Then, I re-import that network in Cytoscape and add an additional view to the collection. 3) Now I export again to NDEx **as Collection** and want to UPDATE the existing network... Is this going to work?_ 
+* Rudi- _Let's consider this use case: 1) I export a network with 1 view to NDEx **as New Network**. 2) Then, I re-import that network in Cytoscape and add an additional view to the collection. 3) Now I export again to NDEx **as Collection** and want to UPDATE the existing network... Is this going to work?_ 
