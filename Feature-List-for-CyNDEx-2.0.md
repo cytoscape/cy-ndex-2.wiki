@@ -9,6 +9,7 @@ The following features describe the current behavior of CyNDEx v1.0 with one add
 ### Make an NDEx connection configuration the "current NDEx".
 * CyNDEx v1.3 checks the connection and authenticates the user when a new configuration becomes current.
 * CyNDEx v1.3 returns an error if either connection or authentication fail.
+
 ***
 
 
