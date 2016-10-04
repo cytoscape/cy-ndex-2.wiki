@@ -4,7 +4,7 @@ The following features describe the current behavior of CyNDEx v1.0 with one add
 ### Create an NDEx Connection Configuration
 * Defaults to www.ndexbio.org (Public), anonymous user.
 * User can optionally add account credentials.
-* User can store NDEx connection configurations (i.e. for accounts on different NDEx servers OR for the management of multiple accounts on the same server).
+* User can store NDEx connection configurations (i.e. for use of accounts on different NDEx servers or multiple accounts on the same server).
 
 ### Make an NDEx connection configuration the "current NDEx".
 * CyNDEx v1.3 checks the connection and authenticates the user when a new configuration becomes current.
