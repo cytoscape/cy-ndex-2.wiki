@@ -14,7 +14,8 @@ The following features describe the current behavior of CyNDEx v1.0 with one add
 ### Search for Networks in the "current NDEx"
 * Includes option to restrict search to networks _owned_ by the user
 * Search results in table view.  
-* Search results may be sorted by column. 
+* Search results may be sorted by column.
+* The interface provides a warning message about file formats and a link to the CyNDEx Tutorial page. 
 
 ### Retrieve a Network from the current NDEx as a Collection
 * The collection for a simple network from NDEx is a collection with only one view
