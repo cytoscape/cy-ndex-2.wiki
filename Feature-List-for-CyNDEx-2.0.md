@@ -1,7 +1,6 @@
 The following features describe the current behavior of CyNDEx v1.0 with one addition (see below) 
 
 ## Server Connection
-
 ### Create an NDEx Connection Configuration
 * Defaults to www.ndexbio.org, anonymous user
 * User can optionally add account credentials
