@@ -39,8 +39,8 @@ The following features describe the current behavior of CyNDEx v1.0 with one add
 ### Notes and Questions
 
 * Rudi: Will the following user story work?
-** I export a network with 1 view to NDEx **as New Network**.
-** Then, I re-import that network in Cytoscape and add an additional view to the Cytoscape collection
+* * I export a network with 1 view to NDEx **as New Network**.
+* * Then, I re-import that network in Cytoscape and add an additional view to the Cytoscape collection
 ** I **update** the NDEx network **as a Collection**
 ** OR vice-versa I save the Cytoscape collection as a new network, then later I update it as a collection.
 * Possible minor improvement for CyNDEx 2.0: enable updating of a network immediately after saving as a new network. 
