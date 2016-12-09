@@ -1,26 +1,27 @@
 # Testing space
 
-Source: {NDEx, Local}
-Destination: {NDEx, Local}
-NDExVisibility: {Public, Private}
-NDExOwnership: {Personal, Group}
-WriteMode: {Overwrite, New}
-CytoMember: {Collection, Subnet}
-CommQuality: {Fast, Slow, Flakey, None}
-LogState: {LoggedIn, LoggedOut}
-Operations: {Load, Store}
-AttributeContent: {ASCII, UTF-8}
-UserMetaInfo: {Title, Author, Organism, Disease, Tissue, RightsHolder, Reference, Description}
+    Source: {NDEx, Local} 
+    Destination: {NDEx, Local}
+    NDExVisibility: {Public, Private}
+    NDExOwnership: {Personal, Group}
+    WriteMode: {Overwrite, New}
+    CytoMember: {Collection, Subnet}
+    CommQuality: {Fast, Slow, Flakey, None}
+    LogState: {LoggedIn, LoggedOut}
+    Operations: {Load, Store}
+    AttributeContent: {ASCII, UTF-8}
+    UserMetaInfo: {Title, Author, Organism, Disease, Tissue, RightsHolder, Reference, Description}
 
 In principal, the testing space is defined by:
 
 ## Load
-Source x NDExVisiblity x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo
+    Source x NDExVisiblity x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo
  ... verified by inspection in Cytoscape
 
 ## Store
-Destination x NDExVisibility x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo
+    Destination x NDExVisibility x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo
  ... where NDExVisibility, NDExOwnership are inherited from Load operation
+
  ... verified by error message in Save dialog and by inspection in NDExBio
 
 Clearly, the test space is too large to exhaustively test. We will choose slices judiciously, and then add back in points of particular interest or risk.
@@ -28,18 +29,18 @@ Clearly, the test space is too large to exhaustively test. We will choose slices
 # Additional test cases
 
 ## Store
-CytoMember == null
-CytoMember = multiple collections, multiple subnetworks from different collections
+    CytoMember == null
+    CytoMember = multiple collections, multiple subnetworks from different collections
 
-LogState changed between Load and Store
+    LogState changed between Load and Store
 
-UserMetaInfo changed between Load and Store
+    UserMetaInfo changed between Load and Store
 
-UserMetaInfo, AttributeContent contain invalid NDEx or Cytoscape characters
+    UserMetaInfo, AttributeContent contain invalid NDEx or Cytoscape characters
 
-Store aborted part way through
+    Store aborted part way through
 
 ## Load
-Load aborted part way through (varying |Cytomember| from 1..n)
+    Load aborted part way through (varying |Cytomember| from 1..n)
 
 
