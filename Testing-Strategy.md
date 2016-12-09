@@ -10,17 +10,36 @@ CommQuality: {Fast, Slow, Flakey, None}
 LogState: {LoggedIn, LoggedOut}
 Operations: {Load, Store}
 AttributeContent: {ASCII, UTF-8}
-UserMetaInfo
+UserMetaInfo: {Title, Author, Organism, Disease, Tissue, RightsHolder, Reference, Description}
 
 In principal, the testing space is defined by:
 
 ## Load
-Source x NDExVisiblity x NDExOwnership x CommQuality x LogState x AttributeContent
+Source x NDExVisiblity x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo
+ ... verified by inspection in Cytoscape
 
 ## Store
-Destination x NDExVisibility x NDExOwnership x CommQuality x LogState x AttributeContent
+Destination x NDExVisibility x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo
  ... where NDExVisibility, NDExOwnership are inherited from Load operation
+ ... verified by error message in Save dialog and by inspection in NDExBio
+
+Clearly, the test space is too large to exhaustively test. We will choose slices judiciously, and then add back in points of particular interest or risk.
 
 # Additional test cases
 
-Load
+## Store
+CytoMember == null
+CytoMember = multiple collections, multiple subnetworks from different collections
+
+LogState changed between Load and Store
+
+UserMetaInfo changed between Load and Store
+
+UserMetaInfo, AttributeContent contain invalid NDEx or Cytoscape characters
+
+Store aborted part way through
+
+## Load
+Load aborted part way through (varying |Cytomember| from 1..n)
+
+
