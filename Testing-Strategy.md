@@ -12,15 +12,16 @@
     AttributeContent: {ASCII, UTF-8}
     UserMetaInfo: {Title, Author, Organism, Disease, Tissue, RightsHolder, Reference, Description}
     NetSize: {nil, Small100, Medium1000, Large50000, TooLarge}
+    Server: {v1.3, v2.0}
 
 In principal, the testing space is defined by:
 
 ## Load
-    Source x NDExVisiblity x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo x NetSize
+    Source x NDExVisiblity x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo x NetSize x Server
  ... verified by inspection in Cytoscape
 
 ## Store
-    Destination x NDExVisibility x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo x NetSize
+    Destination x NDExVisibility x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo x NetSize x Server
  ... where NDExVisibility, NDExOwnership are inherited from Load operation
 
  ... verified by error message in Save dialog and by inspection in NDExBio
