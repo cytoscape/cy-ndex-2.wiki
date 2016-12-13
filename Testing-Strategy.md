@@ -11,15 +11,16 @@
     Operations: {Load, Store}
     AttributeContent: {ASCII, UTF-8}
     UserMetaInfo: {Title, Author, Organism, Disease, Tissue, RightsHolder, Reference, Description}
+    NetSize: {nil, Small100, Medium1000, Large50000, TooLarge}
 
 In principal, the testing space is defined by:
 
 ## Load
-    Source x NDExVisiblity x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo
+    Source x NDExVisiblity x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo x NetSize
  ... verified by inspection in Cytoscape
 
 ## Store
-    Destination x NDExVisibility x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo
+    Destination x NDExVisibility x NDExOwnership x CommQuality x LogState x AttributeContent x UserMetaInfo x NetSize
  ... where NDExVisibility, NDExOwnership are inherited from Load operation
 
  ... verified by error message in Save dialog and by inspection in NDExBio
@@ -42,5 +43,7 @@ Clearly, the test space is too large to exhaustively test. We will choose slices
 
 ## Load
     Load aborted part way through (varying |Cytomember| from 1..n)
+
+    Load aborted because network was too large ... must be graceful
 
 
